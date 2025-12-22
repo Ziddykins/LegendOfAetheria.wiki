@@ -5,7 +5,7 @@
 
 The following files were used as context for generating this wiki page:
 
-- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CONTRIBUTING.md](https://github.com/Ziddykins/LegendOfAetheria/CONTRIBUTING.md)
 - [README.md](README.md)
 - [functions.php](functions.php)
 - [game.php](game.php)
